@@ -1,6 +1,6 @@
 function Description({description}) {
     return (
-        <p>{{description}}</p>
+        description
     )
 }
 

@@ -1,6 +1,8 @@
-function Image({image, name}) {
+import { Card } from "react-bootstrap"
+
+function Image({image}) {
     return (
-        <img src={image} alt={name + "image"}/>
+        <Card.Img variant="top" src={image}/>
     )
 }
 

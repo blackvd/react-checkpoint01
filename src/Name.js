@@ -1,6 +1,6 @@
 function Name({name}) {
     return (
-        <span>{{name}}</span>
+        name
     )
 }
 

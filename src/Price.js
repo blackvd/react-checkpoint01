@@ -1,6 +1,6 @@
 function Price({price}) {
     return (
-        <span>{{price}}</span>
+        <span style={{marginRight: 8, fontWeight: 'bold'}}>{price} USD</span>
     )
 }
 
